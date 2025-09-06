@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="cover.png">
+  <script type="text/javascript" async
+    src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js?config=TeX-MML-AM_CHTML">
+  </script>
+  
+  <title>Quantum Field Theory I: Foundations and Abelian & non-abelian gauge theories - Book</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; display: flex; }
+    header { background: #662e0096; color: white; padding: 10px; text-align: center; }
+    #sidebar { width: 250px; background: #f4f4f4; padding: 10px; height: 100vh; overflow-y: auto; }
+    #content { flex: 1; padding: 20px; }
+    a { text-decoration: none; color: #003366; display: block; margin: 5px 0; }
+    a:hover { text-decoration: underline; }
+    img { max-width: 150px; margin: 10px auto; display: block; }
+    .chapter { margin-bottom: 40px; }
+  </style>
+</head>
+<body>
+  <div id="sidebar">
+    <img src="cover.png" alt="Book Cover">
+   <p><i>Quantum Field Theory I: Foundations and Abelian & non-abelian gauge theories</i></p>
+
+    <p><strong>Author:Medhat ullah</strong>---</p>
+    <nav>
+      <a href="#ch1">1. Introduction to Gauge Symmetry</a>
+<a href="#ch2">2. Mathematical Tools: Lie Groups and Algebras</a>
+<a href="#ch3">3. Electromagnetism as a Gauge Theory (U(1))</a>
+<a href="#ch4">4. Abelian Higgs Mechanism</a>
+<a href="#ch5">5. Yang–Mills Theory (Non-Abelian Gauge Fields)</a>
+<a href="#ch6">6. Quantization and Ghosts</a>
+<a href="#ch7">7. The Standard Model: Electroweak and QCD</a>
+<a href="#ch8">8. Anomalies in Gauge Theories</a>
+<a href="#ch9">9. Topology in Gauge Theories</a>
+<a href="#ch10">10. Beyond the Standard Model</a>
+<a href="#ch11">11. Worked Problems and Exercises</a>
+<a href="#ch12">12. Computational Approaches (Lattice Gauge Theory)</a>
+
+   
+    </nav>
+  </div>
+
+  <div id="content">
+    <header>
+      <h1>Quantum Field Theory I: Foundations and Abelian & non-abelian gauge theories</h1>
+      <p>Author: Medhat Ullah</p>
+    </header>
+
+    <h2 id="ch1">1. Introduction to Gauge Symmetry</h2>
+  <p>
+    A <b>gauge symmetry</b> is an invariance of a physical system under local
+    transformations. For example, in electrodynamics, the Lagrangian remains
+    invariant under the transformation
+  </p>
+
+  <p>
+    \[
+    \psi(x) \;\to\; e^{i\alpha(x)} \psi(x), \quad
+    A_\mu(x) \;\to\; A_\mu(x) - \frac{1}{e} \partial_\mu \alpha(x).
+    \]
+  </p>
+
+  <p>
+    This principle leads naturally to the introduction of the covariant derivative:
+  </p>
+
+  <p>
+    \[
+    D_\mu = \partial_\mu + i e A_\mu.
+    \]
+  </p>
+
+  <p>
+    The corresponding field strength tensor is defined as
+  </p>
+
+  <p>
+    \[
+    F_{\mu\nu} = \partial_\mu A_\nu - \partial_\nu A_\mu.
+    \]
+  </p>
+
+  <!-- Chapter 2 -->
+  <h2 id="ch2">2. Mathematical Tools: Lie Groups and Algebras</h2>
+  <p>
+    Gauge theories are formulated in terms of <b>Lie groups</b>. For example,
+    the group \( U(1) \) describes electromagnetism, while
+    \( SU(2) \) and \( SU(3) \) describe the weak and strong interactions.
+  </p>
+
+  <p>
+    A Lie algebra consists of generators \( T^a \) that satisfy commutation relations:
+  </p>
+
+  <p>
+    \[
+    [T^a, T^b] = i f^{abc} T^c,
+    \]
+  </p>
+
+  <p>
+    where \( f^{abc} \) are the structure constants of the algebra. For \( SU(2) \),
+    the generators can be represented by the Pauli matrices:
+  </p>
+
+  <p>
+    \[
+    \sigma_1 = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \quad
+    \sigma_2 = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}, \quad
+    \sigma_3 = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}.
+    \]
+  </p>
+  <!-- Chapter 3 -->
+<h2 id="ch3">3. Electromagnetism as a Gauge Theory (U(1))</h2>
+<p>
+Electromagnetism can be formulated as a gauge theory with symmetry group \( U(1) \).
+The Lagrangian for a Dirac field interacting with the gauge field is:
+\[
+\mathcal{L} = \bar{\psi}(i \gamma^\mu D_\mu - m)\psi - \frac{1}{4} F_{\mu\nu} F^{\mu\nu},
+\]
+where
+\[
+D_\mu = \partial_\mu + i e A_\mu, \quad F_{\mu\nu} = \partial_\mu A_\nu - \partial_\nu A_\mu.
+\]
+</p>
+
+<!-- Chapter 4 -->
+<h2 id="ch4">4. Abelian Higgs Mechanism</h2>
+<p>
+The Abelian Higgs mechanism demonstrates how gauge bosons acquire mass through
+spontaneous symmetry breaking. Consider a scalar field \( \phi \) with potential
+\[
+V(\phi) = \mu^2 |\phi|^2 + \lambda |\phi|^4.
+\]
+When \( \mu^2 < 0 \), the vacuum expectation value is
+\[
+\langle \phi \rangle = \frac{v}{\sqrt{2}}, \quad v = \sqrt{-\mu^2 / \lambda}.
+\]
+This results in a massive gauge boson with mass \( m_A = e v \).
+</p>
+
+<!-- Chapter 5 -->
+<h2 id="ch5">5. Yang–Mills Theory (Non-Abelian Gauge Fields)</h2>
+<p>
+For a non-Abelian gauge group \( SU(N) \), the covariant derivative is
+\[
+D_\mu = \partial_\mu + i g A_\mu^a T^a,
+\]
+and the field strength tensor is
+\[
+F_{\mu\nu}^a = \partial_\mu A_\nu^a - \partial_\nu A_\mu^a + g f^{abc} A_\mu^b A_\nu^c.
+\]
+The Yang–Mills Lagrangian is
+\[
+\mathcal{L}_{YM} = -\frac{1}{4} F_{\mu\nu}^a F^{a\mu\nu}.
+\]
+</p>
+
+<!-- Chapter 6 -->
+<h2 id="ch6">6. Quantization and Ghosts</h2>
+<p>
+To quantize non-Abelian gauge theories, gauge fixing is required. Using the
+Faddeev–Popov procedure, ghost fields \( c^a \) are introduced:
+\[
+\mathcal{L}_{ghost} = \bar{c}^a (-\partial^\mu D_\mu^{ab}) c^b,
+\]
+where
+\[
+D_\mu^{ab} = \delta^{ab}\partial_\mu + g f^{acb} A_\mu^c.
+\]
+These ghost fields ensure unitarity and consistency of the quantized theory.
+</p>
+
+<!-- Chapter 7 -->
+<h2 id="ch7">7. The Standard Model: Electroweak and QCD</h2>
+<p>
+The Standard Model gauge group is
+\[
+SU(3)_C \times SU(2)_L \times U(1)_Y.
+\]
+Electroweak unification combines \( SU(2)_L \) and \( U(1)_Y \), with gauge bosons
+\[
+W_\mu^i \quad (i=1,2,3), \quad B_\mu.
+\]
+The physical photon and \( Z \)-boson arise from mixing:
+\[
+A_\mu = \cos\theta_W B_\mu + \sin\theta_W W_\mu^3, \quad
+Z_\mu = -\sin\theta_W B_\mu + \cos\theta_W W_\mu^3.
+\]
+QCD is described by an \( SU(3) \) gauge theory with gluons as gauge bosons.
+</p>
+
+<!-- Chapter 8 -->
+<h2 id="ch8">8. Anomalies in Gauge Theories</h2>
+<p>
+Quantum anomalies occur when a classical symmetry is broken upon quantization.
+For example, the axial anomaly in QED is given by
+\[
+\partial_\mu J_5^\mu = \frac{e^2}{16\pi^2} F_{\mu\nu} \tilde{F}^{\mu\nu}.
+\]
+Consistency of the Standard Model requires cancellation of gauge anomalies
+between fermion generations.
+</p>
+
+<!-- Chapter 9 -->
+<h2 id="ch9">9. Topology in Gauge Theories</h2>
+<p>
+Gauge fields can have non-trivial topological structures. For example, the
+instanton solution in \( SU(2) \) is characterized by a winding number:
+\[
+Q = \frac{1}{32\pi^2} \int d^4x \; F_{\mu\nu}^a \tilde{F}^{a\mu\nu}.
+\]
+Magnetic monopoles also arise in certain gauge theories as topological defects.
+</p>
+
+<!-- Chapter 10 -->
+<h2 id="ch10">10. Beyond the Standard Model</h2>
+<p>
+Gauge theories extend beyond the Standard Model. Grand Unified Theories (GUTs)
+combine gauge groups, e.g.
+\[
+SU(5) \supset SU(3)_C \times SU(2)_L \times U(1)_Y.
+\]
+Supersymmetric gauge theories introduce superpartners for each particle.
+In string theory, gauge interactions emerge naturally from the vibration modes
+of strings and D-branes.
+</p>
+<!-- Chapter 11 -->
+<h2 id="ch11">11. Worked Problems and Exercises</h2>
+<p>
+Gauge theory concepts are best understood through practice.  
+<br><br>
+<b>Problem 1:</b> Show that the covariant derivative transforms covariantly under a local \( SU(N) \) transformation.  
+\[
+D_\mu \psi(x) \;\to\; U(x) D_\mu \psi(x),
+\]
+where \( U(x) = e^{i \alpha^a(x) T^a} \).  
+<br><br>
+<b>Problem 2:</b> Derive the equations of motion from the Yang–Mills Lagrangian using the Euler–Lagrange equations.  
+\[
+\mathcal{L}_{YM} = -\frac{1}{4} F_{\mu\nu}^a F^{a\mu\nu}.
+\]
+This yields
+\[
+D^\mu F_{\mu\nu}^a = g j_\nu^a.
+\]
+<br><br>
+<b>Problem 3:</b> Compute the mass of the gauge boson in the Abelian Higgs model given the vacuum expectation value \( v \).  
+\[
+m_A = e v.
+\]
+</p>
+
+<!-- Chapter 12 -->
+<h2 id="ch12">12. Computational Approaches (Lattice Gauge Theory)</h2>
+<p>
+Lattice gauge theory provides a non-perturbative formulation of gauge theories
+on a discrete spacetime lattice. The gauge fields are represented by link
+variables:
+\[
+U_\mu(x) = e^{i a g A_\mu(x)},
+\]
+where \( a \) is the lattice spacing.  
+<br><br>
+The Wilson action is used to define the path integral:
+\[
+S_W = \frac{\beta}{N} \sum_{\Box} \text{Re} \, \text{Tr} \left( 1 - U_\Box \right),
+\]
+with
+\[
+U_\Box = U_\mu(x) U_\nu(x+\hat{\mu}) U_\mu^\dagger(x+\hat{\nu}) U_\nu^\dagger(x).
+\]
+Lattice QCD has been used to compute hadron masses and study confinement.
+</p>
+
+
+      </div>
+
+    </body> 
+</html> 
